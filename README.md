@@ -1,26 +1,26 @@
 ### Venkatesh Murugadas
 
-AI Engineer at [Hypatos](https://www.hypatos.ai/) working on production LLMs, AI agents, and applied NLP in Berlin. Previously first employee at Twain, ML inference optimization at Insaas.ai, and MSc Legal NLP research at OVGU Magdeburg.
+AI Engineer at [Hypatos](https://www.hypatos.ai/) building production LLMs, AI agents, and document automation in Berlin. Previously first employee at Twain (>95% LLM acceptance in Azure production), cut Transformer CPU inference latency by 85% via ONNX/quantization at Insaas.ai, and researched legal NLI dataset failures at OVGU Magdeburg.
 
-#### Selected Work
+#### Flagship Work
 
 **AI Systems & Research**
 - [multimodal_agentic_rag](https://github.com/VenkateshDas/multimodal_agentic_rag) — DocuAssist: agentic PDF RAG with verified citations and figure grounding (Docling, Agno, pgvector)
-- [deep-research-agent](https://github.com/VenkateshDas/deep-research-agent) — Multi-agent web research pipeline with parallel subagents, SearXNG, and evaluation harness
+- [deep-research-agent](https://github.com/VenkateshDas/deep-research-agent) — Multi-agent web research pipeline with parallel subagents, SearXNG, and 20-query eval suite
 - [nli_artefacts_detection](https://github.com/VenkateshDas/nli_artefacts_detection) — MSc thesis uncovering and mitigating language artifacts (15–20% drop) in COLIEE legal NLI
-- [knowledgebot](https://github.com/VenkateshDas/knowledgebot) — Telegram multi-agent bot for curating and querying a personal knowledge base
-- [Attention-Classification](https://github.com/VenkateshDas/Attention-Classification) — Technical deep-dive on Attention mechanisms for text classification and NLI
 
-**Products & Tools**
-- [pulse](https://github.com/VenkateshDas/pulse) — Native macOS SwiftUI system monitor in the menu bar
+**Native Products**
+- [pulse](https://github.com/VenkateshDas/pulse) — Native macOS SwiftUI system monitor in the menu bar (340+ commits, 22 releases)
 - [sparkbox](https://github.com/VenkateshDas/sparkbox) — Android personal knowledge capture with OnePlus Live Alerts and Obsidian vault sync
-- [paperfold](https://github.com/VenkateshDas/paperfold) — Offline-first mobile PDF flipbook reader (PWA + PDF.js)
-- [BeCurious](https://venkateshdas.github.io/BeCurious/) — Digital garden for technical research and learning in public
+
+More: [knowledgebot](https://github.com/VenkateshDas/knowledgebot) · [Attention-Classification](https://github.com/VenkateshDas/Attention-Classification) · [paperfold](https://github.com/VenkateshDas/paperfold)
 
 #### Selected Writing
 - [Dissecting Llama 4](https://venkateshdas.substack.com/p/dissecting-llama-4) — Mixture-of-Experts architecture trade-offs for applied AI engineers
-- [Agents Simplified](https://venkateshdas.substack.com) — Mental models for dependable agentic workflows without orchestration bloat
-- [Multi-Agent Medical Reasoning (ReasonMed)](https://venkateshdas.substack.com) — Structured multi-agent patterns in high-stakes reasoning
+- [The Harness Is the Product](https://venkateshdas.github.io/BeCurious/Technology/The-Harness-Is-the-Product) — Why agent reliability comes from orchestration and evaluation harnesses, not raw model swaps
+- [The Anatomy of a Good Question](https://venkateshdas.github.io/BeCurious/Writing--and--Thinking/The-Anatomy-of-a-Good-Question) — Spotting the real gap before jumping to solutions
 
-#### Links
+#### Advisory & Connect
+Open to technical advisory, Responsible AI & evaluation audits, and enterprise or public-sector LLM architecture.
+
 [Substack](https://venkateshdas.substack.com) · [LinkedIn](https://www.linkedin.com/in/venkatesh-murugadas/) · [Topmate](https://topmate.io/venkatesh_murugadas/) · [Digital Garden](https://venkateshdas.github.io/BeCurious/)
