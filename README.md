@@ -1,6 +1,6 @@
 ### Venkatesh Murugadas
 
-AI Engineer at [Hypatos](https://www.hypatos.ai/) building production LLMs, AI agents, and document automation in Berlin. Previously first employee at Twain (>95% LLM acceptance in Azure production), cut Transformer CPU inference latency by 85% via ONNX/quantization at Insaas.ai, and researched legal NLI dataset failures at OVGU Magdeburg.
+AI & Forward Deployed Engineer at [Hypatos](https://www.hypatos.ai/) in Berlin — led the LLM OCR migration cutting document OCR costs by 98%, built Hypatos Validate 0-to-1 as Forward Deployed Engineer, and hardened multi-tenant MCP / OAuth 2.1 agent infrastructure in Composer. Previously first employee at Twain (>95% LLM acceptance in Azure production), cut Transformer CPU latency by 85% via ONNX/quantization at Insaas.ai, and researched legal NLI dataset failures at OVGU Magdeburg.
 
 #### Flagship Work
 
@@ -23,4 +23,4 @@ More: [knowledgebot](https://github.com/VenkateshDas/knowledgebot) · [Attention
 #### Advisory & Connect
 Open to technical advisory, Responsible AI & evaluation audits, and enterprise or public-sector LLM architecture.
 
-[Substack](https://venkateshdas.substack.com) · [LinkedIn](https://www.linkedin.com/in/venkatesh-murugadas/) · [Topmate](https://topmate.io/venkatesh_murugadas/) · [Digital Garden](https://venkateshdas.github.io/BeCurious/)
+[Portfolio](https://venkateshdas.github.io/) · [Substack](https://venkateshdas.substack.com) · [LinkedIn](https://www.linkedin.com/in/venkatesh-murugadas/) · [Topmate](https://topmate.io/venkatesh_murugadas/) · [Digital Garden](https://venkateshdas.github.io/BeCurious/)
