@@ -1,6 +1,6 @@
 ### Venkatesh Murugadas
 
-AI & Forward Deployed Engineer at [Hypatos](https://www.hypatos.ai/) in Berlin — led the LLM OCR migration cutting document OCR costs by 98%, built Hypatos Validate 0-to-1 as Forward Deployed Engineer, and hardened multi-tenant MCP / OAuth 2.1 agent infrastructure in Composer. Previously first employee at Twain (>95% LLM acceptance in Azure production), cut Transformer CPU latency by 85% via ONNX/quantization at Insaas.ai, and researched legal NLI dataset failures at OVGU Magdeburg.
+AI & Forward Deployed Engineer at [Hypatos](https://www.hypatos.ai/) in Berlin — led the LLM OCR migration cutting document OCR costs by 98%, built Hypatos Validate 0-to-1 as Forward Deployed Engineer, and built multi-tenant MCP / OAuth 2.1 agent infrastructure in Composer. Previously first employee at Twain (>95% LLM acceptance in Azure production), cut Transformer CPU latency by 85% via ONNX/quantization at Insaas.ai, and researched legal NLI dataset failures at OVGU Magdeburg.
 
 #### Flagship Work
 
@@ -16,11 +16,10 @@ AI & Forward Deployed Engineer at [Hypatos](https://www.hypatos.ai/) in Berlin �
 More: [knowledgebot](https://github.com/VenkateshDas/knowledgebot) · [Attention-Classification](https://github.com/VenkateshDas/Attention-Classification) · [paperfold](https://github.com/VenkateshDas/paperfold)
 
 #### Selected Writing
-- [Dissecting Llama 4](https://venkateshdas.substack.com/p/dissecting-llama-4) — Mixture-of-Experts architecture trade-offs for applied AI engineers
 - [The Harness Is the Product](https://venkateshdas.github.io/BeCurious/Technology/The-Harness-Is-the-Product) — Why agent reliability comes from orchestration and evaluation harnesses, not raw model swaps
 - [The Anatomy of a Good Question](https://venkateshdas.github.io/BeCurious/Writing--and--Thinking/The-Anatomy-of-a-Good-Question) — Spotting the real gap before jumping to solutions
 
 #### Advisory & Connect
 Open to technical advisory, Responsible AI & evaluation audits, and enterprise or public-sector LLM architecture.
 
-[Portfolio](https://venkateshdas.github.io/) · [Substack](https://venkateshdas.substack.com) · [LinkedIn](https://www.linkedin.com/in/venkatesh-murugadas/) · [Topmate](https://topmate.io/venkatesh_murugadas/) · [Digital Garden](https://venkateshdas.github.io/BeCurious/)
+[Portfolio](https://venkateshdas.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkatesh-murugadas/) · [Digital Garden](https://venkateshdas.github.io/BeCurious/)
